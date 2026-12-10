@@ -1,0 +1,19 @@
+{
+  "name": "深港账本 · 双币预算与记账",
+  "short_name": "深港账本",
+  "description": "HKD/RMB 双币预算、双人餐饮控制、深港通勤与四项专项控制预算池管理",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F8FA",
+  "theme_color": "#0D9488",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%230D9488'/%3E%3Crect x='36' y='52' width='120' height='88' rx='16' fill='none' stroke='%23FFFFFF' stroke-width='10'/%3E%3Cpath d='M36 82h120' stroke='%23FFFFFF' stroke-width='10'/%3E%3Ccircle cx='128' cy='112' r='8' fill='%23FFFFFF'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
